@@ -17,7 +17,7 @@ With this connector, developers can efficiently perform CRUD (Create, Read, Upda
 ## Prerequisites
 
 ### System Requirements  
-- Ensure you have **Python 3.10 or higher** (check [compatibility](https://docs.couchbase.com/python-sdk/current/project-docs/compatibility.html#python-version-compat) with the Couchbase SDK).  
+- Ensure you have **Python 3.11 or higher** (check [compatibility](https://docs.couchbase.com/python-sdk/current/project-docs/compatibility.html#python-version-compat) with the Couchbase SDK).  
 - A **Couchbase Capella account** ([Docs](https://docs.couchbase.com/cloud/get-started/intro.html)) **or** a local installation of **Couchbase Server** ([Download](https://www.couchbase.com/downloads)).  
 - An **operational cluster** created in a project (Capella) or properly configured on your local machine (Couchbase Server).  
 - Ensure proper access control:  

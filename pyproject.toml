@@ -7,7 +7,7 @@ name = "couchbase-streamlit-connector"
 dynamic = ["version"]
 description = 'Connector for Couchbase on Streamlit'
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 license = { file = "LICENSE" }
 keywords = ["couchbase", "streamlit", "connector", "couchbase-connector", "streamlit-connector", "couchbase-streamlit-connector"]
 authors = [
@@ -16,9 +16,6 @@ authors = [
 classifiers = [
   "Development Status :: 4 - Beta",
   "Programming Language :: Python",
-  "Programming Language :: Python :: 3.8",
-  "Programming Language :: Python :: 3.9",
-  "Programming Language :: Python :: 3.10",
   "Programming Language :: Python :: 3.11",
   "Programming Language :: Python :: 3.12",
   "Programming Language :: Python :: Implementation :: CPython",
@@ -26,9 +23,10 @@ classifiers = [
 ]
 dependencies = [
   "couchbase==4.3.5",
-  # streamlit >=1.66 and pillow >=13 (needed for the 2026 pillow advisories) require Python >=3.11
-  "streamlit==1.65.0; python_version < '3.11'",
-  "streamlit==1.67.0; python_version >= '3.11'",
+  "streamlit==1.67.0",
+  # streamlit accepts pillow>=9.2; floor at 13.0.0 so existing environments drop the
+  # vulnerable 12.x line (2026 pillow advisories). Pillow 13 requires Python >=3.11.
+  "pillow>=13.0.0",
 ]
 
 [project.urls]
